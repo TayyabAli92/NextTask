@@ -8,18 +8,18 @@ interface TaskStatsProps {
 
 export default function TaskStats({ total, completed, active }: TaskStatsProps) {
   return (
-    <div className="flex flex-wrap gap-4 text-sm text-gray-600 dark:text-gray-300 items-center">
-      <div className="text-sm text-gray-700 dark:text-gray-200">
-        <span className="font-semibold text-gray-800 dark:text-gray-100">{total}</span>
-        <span className="ml-2 text-xs text-gray-500 dark:text-gray-400">total</span>
+    <div className="flex flex-wrap gap-x-3 gap-y-1.5 sm:gap-x-4 text-[10px] sm:text-sm text-gray-600 items-center justify-center sm:justify-start w-full">
+      <div className="flex items-center text-gray-700">
+        <span className="font-semibold text-gray-800">{total}</span>
+        <span className="ml-1 sm:ml-1.5 text-[10px] sm:text-xs text-gray-500">total</span>
       </div>
-      <div className="text-sm">
-  <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 dark:bg-emerald-800/40 dark:text-emerald-200 font-semibold">{active}</span>
-        <span className="ml-2 text-xs text-gray-500 dark:text-gray-400">active</span>
+      <div className="flex items-center">
+        <span className="inline-flex items-center px-1.5 py-0.5 text-[10px] sm:text-xs rounded-full bg-emerald-50 text-emerald-700 font-medium">{active}</span>
+        <span className="ml-1 sm:ml-1.5 text-[10px] sm:text-xs text-gray-500">active</span>
       </div>
-      <div className="text-sm">
-        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-green-50 text-green-700 dark:bg-green-800/40 dark:text-green-200 font-semibold">{completed}</span>
-        <span className="ml-2 text-xs text-gray-500 dark:text-gray-400">completed</span>
+      <div className="flex items-center">
+        <span className="inline-flex items-center px-1.5 py-0.5 text-[10px] sm:text-xs rounded-full bg-green-50 text-green-700 font-medium">{completed}</span>
+        <span className="ml-1 sm:ml-1.5 text-[10px] sm:text-xs text-gray-500">completed</span>
       </div>
     </div>
   );

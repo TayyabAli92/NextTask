@@ -14,8 +14,8 @@ interface TodoListProps {
 export default function TodoList({ todos, onToggle, onUpdate, onDelete }: TodoListProps) {
   if (todos.length === 0) {
     return (
-      <div className="text-center py-12">
-        <p className="text-gray-500 dark:text-gray-400 text-lg">
+      <div className="text-center py-8 sm:py-10 md:py-12">
+        <p className="text-gray-500 text-sm sm:text-base">
           No tasks found. Add one to get started!
         </p>
       </div>
@@ -23,7 +23,7 @@ export default function TodoList({ todos, onToggle, onUpdate, onDelete }: TodoLi
   }
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-2 sm:space-y-3">
       <AnimatePresence mode="popLayout">
         {todos.map((todo) => (
           <TodoItem

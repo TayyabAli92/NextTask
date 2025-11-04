@@ -15,15 +15,15 @@ export default function FilterTabs({ currentFilter, onFilterChange }: FilterTabs
   ];
 
   return (
-    <div className="flex gap-2 bg-transparent p-1 rounded-lg">
+    <div className="flex gap-1.5 sm:gap-2 bg-transparent p-0.5 sm:p-1 rounded-lg">
       {filters.map((filter) => (
         <button
           key={filter.value}
           onClick={() => onFilterChange(filter.value)}
-          className={`flex-1 px-4 py-2 rounded-lg text-sm font-medium transition-all border ${
+          className={`flex-1 px-2 sm:px-4 py-1.5 sm:py-2 rounded-lg text-xs sm:text-sm font-medium transition-all border ${
             currentFilter === filter.value
-              ? 'bg-emerald-600 text-white border-emerald-600 shadow'
-              : 'bg-white/60 dark:bg-gray-700/40 text-gray-700 dark:text-gray-300 border-transparent hover:scale-[1.01]'
+              ? 'bg-emerald-600 text-white border-emerald-600 shadow-sm'
+              : 'bg-white/60 text-gray-700 border-transparent hover:scale-[1.01] active:scale-[0.99]'
           }`}
         >
           {filter.label}
