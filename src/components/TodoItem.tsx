@@ -100,7 +100,7 @@ export default function TodoItem({ todo, onToggle, onUpdate, onDelete }: TodoIte
                 onChange={(e) => setEditText(e.target.value)}
                 onKeyDown={handleKeyDown}
                 onBlur={handleBlur}
-                className="flex-1 px-2 py-1 text-sm sm:text-base rounded border border-emerald-500 bg-white text-gray-800 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                className="flex-1 px-2 py-1 text-sm sm:text-base rounded border border-emerald-500 bg-white text-black focus:outline-none focus:ring-2 focus:ring-emerald-500"
               />
               <button
                 onMouseDown={(e) => e.preventDefault()}
@@ -122,8 +122,8 @@ export default function TodoItem({ todo, onToggle, onUpdate, onDelete }: TodoIte
           ) : (
             <>
               <p
-                className={`text-gray-800 dark:text-gray-100 ${
-                  todo.completed ? 'line-through text-gray-500 dark:text-gray-500' : ''
+                className={`text-black  ${
+                  todo.completed ? 'line-through text-black dark:text-gray-500' : ''
                 }`}
               >
                 {todo.text}
@@ -148,16 +148,16 @@ export default function TodoItem({ todo, onToggle, onUpdate, onDelete }: TodoIte
                   <span className={`text-[10px] sm:text-xs ${
                     todo.dueDate < Date.now() && !todo.completed
                       ? 'text-red-600'
-                      : 'text-gray-500'
+                      : 'text-black'
                   }`}
                   >
                     Due {new Date(todo.dueDate).toLocaleDateString()}
                   </span>
                 ) : (
-                  <span className="text-[10px] sm:text-xs text-gray-400">No due date</span>
+                  <span className="text-[10px] sm:text-xs text-black">No due date</span>
                 )}
 
-                <p className="text-[10px] sm:text-xs text-gray-500">
+                <p className="text-[10px] sm:text-xs text-black">
                   {formatTimeAgo(todo.createdAt)}
                 </p>
               </div>
@@ -169,14 +169,14 @@ export default function TodoItem({ todo, onToggle, onUpdate, onDelete }: TodoIte
     <div className="flex gap-1 sm:gap-2 shrink-0">
                 <button
                   onClick={() => setIsEditing(true)}
-                  className="p-1.5 sm:p-2 text-gray-600 hover:text-emerald-600 transition-colors rounded"
+                  className="p-1.5 sm:p-2 text-black hover:text-emerald-600 transition-colors rounded"
                   aria-label="Edit todo"
                 >
               <Edit2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             </button>
             <button
               onClick={() => onDelete(todo.id)}
-                  className="p-1.5 sm:p-2 text-gray-600 hover:text-red-600 transition-colors rounded"
+                  className="p-1.5 sm:p-2 text-black hover:text-red-600 transition-colors rounded"
               aria-label="Delete todo"
             >
               <Trash2 className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
